@@ -1,0 +1,48 @@
+.pessoas {
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.pessoa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pessoa__imagem {
+    width: 300px;
+    height: 300px;
+    margin: 0 auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 100%;
+}
+
+.pessoa__imagem--roberta {
+    background-image: url("../img/pessoas/roberta.jpg");
+}
+
+.pessoa__imagem--marcela {
+    background-image: url("../img/pessoas/marcela.jpg");
+}
+
+.pessoa__imagem--andreia {
+    background-image: url("../img/pessoas/andreia.jpg");
+}
+
+.pessoa__nome {
+    color: var(--cor-vinho1);
+    font-family: var(--fonte-principal);
+    font-size: 2rem;
+    margin-top: 1rem;
+}
+
+.pessoa__funcao {
+    color: var(--cor-cinza2);
+    font-family: var(--fonte-secundaria);
+    font-size: 1rem;
+    font-weight: 300;
+    margin: 0.5rem 0 2rem 0;
+    text-transform: lowercase;
+}

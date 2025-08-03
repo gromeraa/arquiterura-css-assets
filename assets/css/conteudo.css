@@ -1,0 +1,16 @@
+.conteudo__titulo {
+    font-family: var(--fonte-principal);
+    color: var(--cor-vinho1);
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.conteudo__descricao {
+    font-family: var(--fonte-secundaria);
+    font-weight: 300;
+    color: var(--cor-cinza2);
+    text-align: center;
+    margin: 2rem auto 6rem auto;
+    width: 50%;
+}
+
